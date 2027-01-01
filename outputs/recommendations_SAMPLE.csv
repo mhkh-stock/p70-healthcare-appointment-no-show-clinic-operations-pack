@@ -1,0 +1,6 @@
+priority,recommendation,evidence,expected_impact
+1,Send reminders to every booking made >=1 day ahead and run a 4-week randomised reminder trial to measure the true effect,"Reminder group no-show 17.80% vs 29.12% without (raw gap -11.31 pp, confounded - see method note)",Fewer empty slots; trial gives a causal number before scaling spend
+2,Shorten booking horizon / confirm long-lead bookings 48h ahead,No-show rises from 8.62% same-day to 29.73% at 15+ days,Targets the highest-risk segment
+3,"Overbook 4 extra slot(s) per 20-slot session, review monthly",Binomial model at p_show=0.765: P(overflow >=2) stays <=10% at +4,Recovers idle capacity with bounded overflow risk (assumptions stated)
+4,"Focus first on Dental (20.21% no-show, highest rate) and Dermatology (PKR 2,051,000 lost, largest PKR loss)",Highest department no-show rate and largest department revenue loss are different departments,Largest PKR recovery per fix
+5,Offer waitlist backfill for cancellations and same-day confirmation for online-portal bookings,Cancellations are 6.59% of bookings; online portal is a high no-show channel,Refills freed slots instead of idling them

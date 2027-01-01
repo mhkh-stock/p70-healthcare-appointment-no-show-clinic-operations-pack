@@ -1,0 +1,181 @@
+{
+  "project": "P70 Healthcare Appointment No-Show & Clinic Operations Pack",
+  "client_sample": "Indus Care Clinic (fictional)",
+  "data_label": "SAMPLE - synthetic, seed 70, not real client work",
+  "period": "2026-01-01 to 2026-06-30",
+  "raw_rows": 14798,
+  "clean_appointments": 14710,
+  "quarantined_rows": 88,
+  "headline": {
+    "booked": 14710,
+    "attended": 11259,
+    "no_shows": 2482,
+    "cancellations": 969,
+    "no_show_rate_pct": 18.0627,
+    "cancellation_rate_pct": 6.5874,
+    "revenue_lost_pkr": 6293500
+  },
+  "late_arrivals": {
+    "attended": 11259,
+    "late_over_5min": 1592,
+    "late_rate_pct": 14.1398,
+    "mean_late_minutes": 15.46
+  },
+  "utilisation": {
+    "roster_minutes": 433800,
+    "booked_minutes": 256595,
+    "used_minutes": 196310,
+    "booked_utilisation_pct": 59.1505,
+    "used_utilisation_pct": 45.2536
+  },
+  "revenue": {
+    "collected_fee_pkr": 28254000,
+    "revenue_lost_no_show_pkr": 6293500,
+    "fee_value_cancelled_pkr": 2458500
+  },
+  "reminder_analysis": {
+    "eligible_booked": 11505,
+    "reminder": {
+      "booked": 8501,
+      "attended": 6491,
+      "no_shows": 1406,
+      "cancellations": 604,
+      "no_show_rate_pct": 17.8042,
+      "cancellation_rate_pct": 7.105,
+      "revenue_lost_pkr": 3590000
+    },
+    "no_reminder": {
+      "booked": 3004,
+      "attended": 1979,
+      "no_shows": 813,
+      "cancellations": 212,
+      "no_show_rate_pct": 29.1189,
+      "cancellation_rate_pct": 7.0573,
+      "revenue_lost_pkr": 2027500
+    },
+    "effect_reminder_minus_none": {
+      "diff_pp": -11.3147,
+      "ci95_low_pp": -13.1993,
+      "ci95_high_pp": -9.4301,
+      "z": -12.6701,
+      "p_value": 8.662784370693411e-37
+    },
+    "stratified_by_lead_band": [
+      {
+        "lead_band": "1-3 days",
+        "reminder_rate_pct": 14.2173,
+        "no_reminder_rate_pct": 23.5658,
+        "reminder_booked": 3554,
+        "no_reminder_booked": 1190
+      },
+      {
+        "lead_band": "4-7 days",
+        "reminder_rate_pct": 17.3093,
+        "no_reminder_rate_pct": 30.6393,
+        "reminder_booked": 2483,
+        "no_reminder_booked": 890
+      },
+      {
+        "lead_band": "8-14 days",
+        "reminder_rate_pct": 22.8535,
+        "no_reminder_rate_pct": 32.9225,
+        "reminder_booked": 1704,
+        "no_reminder_booked": 613
+      },
+      {
+        "lead_band": "15+ days",
+        "reminder_rate_pct": 25.7058,
+        "no_reminder_rate_pct": 40.0763,
+        "reminder_booked": 760,
+        "no_reminder_booked": 311
+      }
+    ],
+    "note": "Reminder assignment is not randomised in the SAMPLE data (follow-ups and phone/WhatsApp bookings receive reminders more often), so the raw difference mixes the reminder effect with patient-mix differences. The stratified table and a randomised reminder trial are the honest next steps; do not read the raw gap as a causal effect."
+  },
+  "overbooking": {
+    "session_capacity_slots": 20,
+    "p_show": 0.765398,
+    "recommended_overbook_slots": 4,
+    "rule": "largest overbook with P(overflow >= 2) <= 10%",
+    "table": [
+      {
+        "session_capacity_slots": 20,
+        "overbook_slots": 0,
+        "booked": 20,
+        "p_show": 0.765398,
+        "expected_filled_slots": 15.308,
+        "expected_idle_slots": 4.692,
+        "expected_overflow_patients": 0.0,
+        "prob_any_overflow_pct": 0.0,
+        "prob_overflow_2plus_pct": 0.0
+      },
+      {
+        "session_capacity_slots": 20,
+        "overbook_slots": 1,
+        "booked": 21,
+        "p_show": 0.765398,
+        "expected_filled_slots": 16.0697,
+        "expected_idle_slots": 3.9303,
+        "expected_overflow_patients": 0.0036,
+        "prob_any_overflow_pct": 0.36,
+        "prob_overflow_2plus_pct": 0.0
+      },
+      {
+        "session_capacity_slots": 20,
+        "overbook_slots": 2,
+        "booked": 22,
+        "p_show": 0.765398,
+        "expected_filled_slots": 16.8144,
+        "expected_idle_slots": 3.1856,
+        "expected_overflow_patients": 0.0244,
+        "prob_any_overflow_pct": 2.16,
+        "prob_overflow_2plus_pct": 0.28
+      },
+      {
+        "session_capacity_slots": 20,
+        "overbook_slots": 3,
+        "booked": 23,
+        "p_show": 0.765398,
+        "expected_filled_slots": 17.5169,
+        "expected_idle_slots": 2.4831,
+        "expected_overflow_patients": 0.0873,
+        "prob_any_overflow_pct": 6.79,
+        "prob_overflow_2plus_pct": 1.72
+      },
+      {
+        "session_capacity_slots": 20,
+        "overbook_slots": 4,
+        "booked": 24,
+        "p_show": 0.765398,
+        "expected_filled_slots": 18.147,
+        "expected_idle_slots": 1.853,
+        "expected_overflow_patients": 0.2226,
+        "prob_any_overflow_pct": 15.13,
+        "prob_overflow_2plus_pct": 5.6
+      },
+      {
+        "session_capacity_slots": 20,
+        "overbook_slots": 5,
+        "booked": 25,
+        "p_show": 0.765398,
+        "expected_filled_slots": 18.6793,
+        "expected_idle_slots": 1.3207,
+        "expected_overflow_patients": 0.4557,
+        "prob_any_overflow_pct": 26.86,
+        "prob_overflow_2plus_pct": 12.89
+      },
+      {
+        "session_capacity_slots": 20,
+        "overbook_slots": 6,
+        "booked": 26,
+        "p_show": 0.765398,
+        "expected_filled_slots": 19.1015,
+        "expected_idle_slots": 0.8985,
+        "expected_overflow_patients": 0.7989,
+        "prob_any_overflow_pct": 40.62,
+        "prob_overflow_2plus_pct": 23.58
+      }
+    ]
+  },
+  "verification_checks": 103098
+}

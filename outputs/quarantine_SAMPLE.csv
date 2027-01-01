@@ -1,0 +1,89 @@
+row_uid,appointment_id,department,doctor,slot_start,status,quarantine_reason
+14711,APT-005581,Gynaecology,Dr. F. Noor,2026-03-10 11:20:00,no_show,duplicate_appointment_id
+14712,APT-006311,General Medicine,Dr. A. Raza,2026-03-19 10:45:00,attended,duplicate_appointment_id
+14713,APT-013066,Paediatrics,Dr. H. Aslam,2026-06-10 09:00:00,attended,duplicate_appointment_id
+14714,APT-000366,General Medicine,Dr. A. Raza,2026-01-06 11:15:00,no_show,duplicate_appointment_id
+14715,APT-000470,General Medicine,Dr. S. Iqbal,2026-01-07 09:30:00,attended,duplicate_appointment_id
+14716,APT-004950,Dermatology,Dr. N. Fatima,2026-03-02 09:45:00,attended,duplicate_appointment_id
+14717,APT-000455,Dermatology,Dr. O. Farooq,2026-01-06 11:30:00,attended,duplicate_appointment_id
+14718,APT-004629,Paediatrics,Dr. M. Tariq,2026-02-26 11:00:00,attended,duplicate_appointment_id
+14719,APT-014085,Paediatrics,Dr. M. Tariq,2026-06-23 13:30:00,attended,duplicate_appointment_id
+14720,APT-007540,Dermatology,Dr. N. Fatima,2026-04-02 11:30:00,attended,duplicate_appointment_id
+14721,APT-005861,Paediatrics,Dr. M. Tariq,2026-03-13 12:15:00,attended,duplicate_appointment_id
+14722,APT-011155,General Medicine,Dr. S. Iqbal,2026-05-18 11:45:00,attended,duplicate_appointment_id
+14723,APT-003293,Gynaecology,Dr. F. Noor,2026-02-10 09:40:00,attended,duplicate_appointment_id
+14724,APT-008626,General Medicine,Dr. A. Raza,2026-04-16 12:15:00,attended,duplicate_appointment_id
+14725,APT-001480,Gynaecology,Dr. R. Akhtar,2026-01-19 13:00:00,attended,duplicate_appointment_id
+14726,APT-012995,Gynaecology,Dr. R. Akhtar,2026-06-09 10:20:00,attended,duplicate_appointment_id
+14727,APT-009457,General Medicine,Dr. S. Iqbal,2026-04-27 10:45:00,attended,duplicate_appointment_id
+14728,APT-008962,Dermatology,Dr. N. Fatima,2026-04-20 13:30:00,no_show,duplicate_appointment_id
+14729,APT-BAD000,Dermatology,Dr. O. Farooq,2026-01-03 10:45:00,did_not_come,invalid_status
+14730,APT-BAD001,Paediatrics,Dr. M. Tariq,2026-01-16 10:45:00,did_not_come,invalid_status
+14731,APT-BAD002,Paediatrics,Dr. H. Aslam,2026-02-18 11:45:00,did_not_come,invalid_status
+14732,APT-BAD003,Dermatology,Dr. O. Farooq,2026-02-10 12:15:00,did_not_come,invalid_status
+14733,APT-BAD004,Dermatology,Dr. O. Farooq,2026-03-21 09:30:00,did_not_come,invalid_status
+14734,APT-BAD005,General Medicine,Dr. A. Raza,2026-06-24 11:30:00,did_not_come,invalid_status
+14735,APT-BAD006,Gynaecology,Dr. F. Noor,2026-06-04 12:00:00,did_not_come,invalid_status
+14736,APT-BAD007,Paediatrics,Dr. M. Tariq,2026-03-28 11:45:00,did_not_come,invalid_status
+14737,APT-BAD008,General Medicine,Dr. S. Iqbal,2026-01-29 13:30:00,did_not_come,invalid_status
+14738,APT-BAD009,Paediatrics,Dr. M. Tariq,2026-04-17 10:30:00,did_not_come,invalid_status
+14739,APT-BAD010,General Medicine,Dr. S. Iqbal,2026-06-25 11:15:00,did_not_come,invalid_status
+14740,APT-BAD011,Gynaecology,Dr. F. Noor,2026-03-06 13:00:00,did_not_come,invalid_status
+14741,APT-NEG000,General Medicine,Dr. S. Iqbal,2026-04-25 09:45:00,no_show,non_positive_slot_minutes
+14742,APT-NEG001,Paediatrics,Dr. M. Tariq,2026-01-12 10:00:00,attended,non_positive_slot_minutes
+14743,APT-NEG002,Paediatrics,Dr. H. Aslam,2026-02-19 13:45:00,cancelled,non_positive_slot_minutes
+14744,APT-NEG003,Paediatrics,Dr. H. Aslam,2026-02-07 11:15:00,attended,non_positive_slot_minutes
+14745,APT-NEG004,General Medicine,Dr. A. Raza,2026-04-22 09:30:00,attended,non_positive_slot_minutes
+14746,APT-NEG005,Gynaecology,Dr. F. Noor,2026-03-25 11:20:00,attended,non_positive_slot_minutes
+14747,APT-NEG006,Dermatology,Dr. O. Farooq,2026-03-30 12:15:00,no_show,non_positive_slot_minutes
+14748,APT-NEG007,General Medicine,Dr. S. Iqbal,2026-03-23 09:00:00,no_show,non_positive_slot_minutes
+14749,APT-NEG008,Gynaecology,Dr. F. Noor,2026-02-10 10:00:00,attended,non_positive_slot_minutes
+14750,APT-NEG009,Dermatology,Dr. N. Fatima,2026-02-04 10:15:00,attended,non_positive_slot_minutes
+14751,APT-MD000,General Medicine,,2026-01-23 13:30:00,no_show,missing_doctor
+14752,APT-MD001,Dermatology,,2026-06-23 12:30:00,attended,missing_doctor
+14753,APT-MD002,Dermatology,,2026-03-04 10:00:00,attended,missing_doctor
+14754,APT-MD003,Gynaecology,,2026-03-27 13:40:00,attended,missing_doctor
+14755,APT-MD004,Paediatrics,,2026-05-07 11:15:00,attended,missing_doctor
+14756,APT-MD005,Paediatrics,,2026-01-22 09:00:00,attended,missing_doctor
+14757,APT-MD006,Paediatrics,,2026-01-05 13:30:00,attended,missing_doctor
+14758,APT-MD007,Paediatrics,,2026-06-03 09:15:00,attended,missing_doctor
+14759,APT-MD008,Paediatrics,,2026-05-07 09:45:00,attended,missing_doctor
+14760,APT-MD009,Gynaecology,,2026-04-11 10:00:00,attended,missing_doctor
+14761,APT-MD010,Gynaecology,,2026-03-16 12:40:00,attended,missing_doctor
+14762,APT-MD011,General Medicine,,2026-02-18 10:00:00,attended,missing_doctor
+14763,APT-FUT000,Dental,Dr. B. Shah,2026-07-15 10:00:00,attended,future_dated_slot
+14764,APT-FUT001,Dental,Dr. B. Shah,2026-07-15 10:00:00,attended,future_dated_slot
+14765,APT-FUT002,Physiotherapy,Dr. K. Mehmood,2026-07-15 10:00:00,attended,future_dated_slot
+14766,APT-FUT003,Dermatology,Dr. N. Fatima,2026-07-15 10:00:00,attended,future_dated_slot
+14767,APT-FUT004,General Medicine,Dr. S. Iqbal,2026-07-15 10:00:00,no_show,future_dated_slot
+14768,APT-FUT005,Gynaecology,Dr. R. Akhtar,2026-07-15 10:00:00,attended,future_dated_slot
+14769,APT-FUT006,Dermatology,Dr. O. Farooq,2026-07-15 10:00:00,attended,future_dated_slot
+14770,APT-FUT007,General Medicine,Dr. S. Iqbal,2026-07-15 10:00:00,attended,future_dated_slot
+14771,APT-FUT008,Gynaecology,Dr. F. Noor,2026-07-15 10:00:00,attended,future_dated_slot
+14772,APT-FUT009,Gynaecology,Dr. R. Akhtar,2026-07-15 10:00:00,attended,future_dated_slot
+14773,APT-FEE000,Dermatology,Dr. O. Farooq,2026-01-01 11:00:00,attended,negative_fee
+14774,APT-FEE001,Dermatology,Dr. O. Farooq,2026-05-08 10:00:00,attended,negative_fee
+14775,APT-FEE002,Dermatology,Dr. O. Farooq,2026-05-23 11:45:00,attended,negative_fee
+14776,APT-FEE003,Gynaecology,Dr. F. Noor,2026-06-12 13:40:00,attended,negative_fee
+14777,APT-FEE004,Paediatrics,Dr. H. Aslam,2026-01-05 09:30:00,attended,negative_fee
+14778,APT-FEE005,Gynaecology,Dr. F. Noor,2026-02-16 09:40:00,attended,negative_fee
+14779,APT-FEE006,General Medicine,Dr. A. Raza,2026-02-17 11:00:00,attended,negative_fee
+14780,APT-FEE007,Gynaecology,Dr. R. Akhtar,2026-06-18 11:40:00,attended,negative_fee
+14781,APT-LEAD000,Paediatrics,Dr. M. Tariq,2026-02-02 09:15:00,attended,booked_after_slot
+14782,APT-LEAD001,Paediatrics,Dr. H. Aslam,2026-06-24 12:00:00,attended,booked_after_slot
+14783,APT-LEAD002,Paediatrics,Dr. H. Aslam,2026-02-04 10:45:00,attended,booked_after_slot
+14784,APT-LEAD003,Dermatology,Dr. N. Fatima,2026-05-30 11:30:00,attended,booked_after_slot
+14785,APT-LEAD004,Paediatrics,Dr. H. Aslam,2026-01-02 09:45:00,attended,booked_after_slot
+14786,APT-LEAD005,Dermatology,Dr. O. Farooq,2026-04-27 09:45:00,no_show,booked_after_slot
+14787,APT-LEAD006,Gynaecology,Dr. R. Akhtar,2026-04-20 12:00:00,no_show,booked_after_slot
+14788,APT-LEAD007,Gynaecology,Dr. F. Noor,2026-01-08 09:20:00,attended,booked_after_slot
+14789,APT-LEAD008,Gynaecology,Dr. F. Noor,2026-06-29 09:00:00,attended,booked_after_slot
+14790,APT-LEAD009,Paediatrics,Dr. M. Tariq,2026-02-07 10:30:00,cancelled,booked_after_slot
+14791,APT-DEPT000,Cardiology,Dr. S. Iqbal,2026-02-21 11:00:00,attended,unknown_department
+14792,APT-DEPT001,Cardiology,Dr. M. Tariq,2026-03-26 13:30:00,attended,unknown_department
+14793,APT-DEPT002,Cardiology,Dr. R. Akhtar,2026-03-11 13:00:00,attended,unknown_department
+14794,APT-DEPT003,Cardiology,Dr. H. Aslam,2026-04-06 10:30:00,no_show,unknown_department
+14795,APT-DEPT004,Cardiology,Dr. M. Tariq,2026-01-07 10:30:00,attended,unknown_department
+14796,APT-DEPT005,Cardiology,Dr. O. Farooq,2026-05-18 11:30:00,cancelled,unknown_department
+14797,APT-DEPT006,Cardiology,Dr. O. Farooq,2026-03-17 12:00:00,attended,unknown_department
+14798,APT-DEPT007,Cardiology,Dr. B. Shah,2026-06-11 11:00:00,no_show,unknown_department

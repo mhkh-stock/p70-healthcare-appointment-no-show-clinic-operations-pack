@@ -1,0 +1,9 @@
+reason,rows_quarantined
+duplicate_appointment_id,18
+invalid_status,12
+missing_doctor,12
+booked_after_slot,10
+future_dated_slot,10
+non_positive_slot_minutes,10
+negative_fee,8
+unknown_department,8
